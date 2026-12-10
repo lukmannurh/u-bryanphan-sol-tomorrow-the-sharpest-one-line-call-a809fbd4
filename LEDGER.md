@@ -96,3 +96,11 @@ Built and tested locally. NOT bundled, NOT submitted — parent handles bundling
   - Run 2: `MAKEFUN_OUTPUT_DIR=/tmp/mf-out2 node main.ts` → wrote entry.txt (143 chars), sha256 `652f06494870c1bb2e115568d5af516c5fff7ddf18b6d274333f1422b0c303be`
   - Both match the builder's sha256 — byte-identical output, `cmp` clean. Char count 143, gate 1–160: PASS.
 - Committed with wallet as author (git log at report time).
+
+## Submission
+
+- Submission: 01a25ed8-d64d-70e9-8c22-6204ccc9b003
+- Commit: 6de28fb2a806afd23b0d7c8f8e784ea48cb45813
+- Repo: https://github.com/lukmannurh/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4
+- Claim code: AF-VB1ZA-8Q6MJ-JX4SZ-B57X4
+- Submitted: 2026-12-10T07:26:40.894Z (parent pipeline)
