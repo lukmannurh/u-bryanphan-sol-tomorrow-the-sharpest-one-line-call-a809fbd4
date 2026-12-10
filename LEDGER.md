@@ -84,3 +84,15 @@ complete calls (price + Friday + one catalyst), so criterion 1 never decides.
 ## Status
 
 Built and tested locally. NOT bundled, NOT submitted — parent handles bundling and submission. No makefun record run. No keypair or API key printed.
+
+## Revision — thinking_revised fix
+
+- Reviser session: 10 Dec 2026 ~14:25 WIB. New live recording, anchor re-run BEFORE any file write: `makefun anchor 71a40bc247e0da0b831187dfd42a1ce7253e51d2 round 34694643` (same anchor as builder).
+- Rewrote in this session: main.ts (full rewrite — entry text and program behavior byte-identical; comments tidied; gate limit 160 extracted into named constants MIN_CODE_POINTS / MAX_CODE_POINTS), package.json (same content, no dependencies, run "node main.ts"), LEDGER.md (this section).
+- Winning entry text UNCHANGED:
+  > SOL prints $63.90 Friday after a cool CPI, because the $9.39M Bitwise-only outflow already cleared the only real seller and dip buyers step in.
+- Re-tests (Node v24.22.1):
+  - Run 1: `MAKEFUN_OUTPUT_DIR=/tmp/mf-out1 node main.ts` → wrote entry.txt (143 chars), sha256 `652f06494870c1bb2e115568d5af516c5fff7ddf18b6d274333f1422b0c303be`
+  - Run 2: `MAKEFUN_OUTPUT_DIR=/tmp/mf-out2 node main.ts` → wrote entry.txt (143 chars), sha256 `652f06494870c1bb2e115568d5af516c5fff7ddf18b6d274333f1422b0c303be`
+  - Both match the builder's sha256 — byte-identical output, `cmp` clean. Char count 143, gate 1–160: PASS.
+- Committed with wallet as author (git log at report time).

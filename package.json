@@ -1,1 +1,10 @@
-{"description":"SOL Tomorrow: The Sharpest One-Line Call — one exact SOL/USD price call for Friday Dec 11 plus its single catalyst.","name":"sol-tomorrow-one-line-call","private":true,"scripts":{"run":"node main.ts"},"type":"module","version":"1.0.0"}
+{
+  "name": "sol-tomorrow-one-line-call",
+  "version": "1.0.0",
+  "description": "SOL Tomorrow: The Sharpest One-Line Call — one exact SOL/USD price call for Friday Dec 11 plus its single catalyst.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "run": "node main.ts"
+  }
+}
